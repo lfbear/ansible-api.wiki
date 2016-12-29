@@ -29,4 +29,8 @@
 - c: {int} the number of concurrence  (optional, default value is 50.)
 
 ## post data sample:
-{"n":"play#id@project","h":"all","f":"/home/myname/myplayboo.yml","s":"1aa8c17520df23f0479423ff830316acf","c":50}
+{"n":"play#id@project","h":"all","f":"/home/myname/myplaybook.yml","s":"1aa8c17520df23f0479423ff830316acf","c":50}
+
+# About name (n) upon
+
+name's format likes this: intro#id@project, keep this format, you can receive a struct info from webscoket. 
