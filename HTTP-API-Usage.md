@@ -22,7 +22,7 @@
 ## method: post
 ## post data struct:
 
-- n: playbook name [string] (will cover the name in yml file. after version 0.1.2, exclude 0.1.2)
+- n: playbook name {string} (will cover the name in yml file. after version 0.1.2, exclude 0.1.2)
 - h: host you wanna to run at, ex: all / 127.0.0.1 / 192.168.1.1,192.168.1.2
 - f: playbook file name (*.yml)
 - s: sign string for this request = md5(n+h+f+key) (key can be defined at sign_key)
