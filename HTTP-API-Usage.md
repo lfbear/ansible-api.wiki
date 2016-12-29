@@ -4,13 +4,13 @@
 ## data type: json string
 ## method: post
 ## post data struct:
-- n: task name (after version 0.1.2, exclude 0.1.2)
-- m: command / script
-- a: your shell command / your script path
-- t: host you wanna to run at, ex: all / 127.0.0.1 / 192.168.1.1,192.168.1.2
-- s: sign string for this request = md5(n+m+t+key) (key can be defined at sign_key)
-- r: exec shell/script as root (optional, default:False)
-- c: the number of concurrence  (optional, default value is 50)
+- n: {string} task name (after version 0.1.2, exclude 0.1.2)
+- m: {string} command / script
+- a: {string} your shell command / your script path
+- t: {string} host you wanna to run at, ex: all / 127.0.0.1 / 192.168.1.1,192.168.1.2
+- s: {string} sign string for this request = md5(n+m+t+key) (key can be defined at sign_key)
+- r: {bool} exec shell/script as root (optional, default:False)
+- c: {int} the number of concurrence  (optional, default value is 50)
 
 ## post data sample:
 - shell mode: {"n":"task#id@project","m":"command","a":"df -h","t":"127.0.0.1","s":"1aa8c17520df23f0479423ff830316acf"}
@@ -22,11 +22,11 @@
 ## method: post
 ## post data struct:
 
-- n: playbook name {string} (will cover the name in yml file. after version 0.1.2, exclude 0.1.2)
-- h: host you wanna to run at, ex: all / 127.0.0.1 / 192.168.1.1,192.168.1.2
-- f: playbook file name (*.yml)
-- s: sign string for this request = md5(n+h+f+key) (key can be defined at sign_key)
-- c: the number of concurrence  (optional, default value is 50.)
+- n: {string} playbook name (will cover the name in yml file. after version 0.1.2, exclude 0.1.2)
+- h: {string} host you wanna to run at, ex: all / 127.0.0.1 / 192.168.1.1,192.168.1.2
+- f: {string} playbook file name (*.yml)
+- s: {string} sign string for this request = md5(n+h+f+key) (key can be defined at sign_key)
+- c: {int} the number of concurrence  (optional, default value is 50.)
 
 ## post data sample:
 {"n":"play#id@project","h":"all","f":"/home/myname/myplayboo.yml","s":"1aa8c17520df23f0479423ff830316acf","c":50}
