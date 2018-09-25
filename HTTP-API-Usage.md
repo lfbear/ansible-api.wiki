@@ -11,7 +11,7 @@
   - s: {string} sign string for this request = md5(n+m+t+key) (key can be defined at sign_key)
   - r: {bool} exec shell/script as root (optional, default:False)
   - c: {int} the number of concurrence  (optional, default value is 50)
-  - i: {bool} immediately get response IT'S asynchronous mode (optional, default:False)
+  - i: {bool} immediately get response, IT'S asynchronous mode (optional, default:False)
 
 + post data sample:
   - shell mode: {"n":"task#id@project","m":"command","a":"df -h","t":"127.0.0.1","s":"1aa8c17520df23f0479423ff830316acf"}
@@ -27,7 +27,7 @@
   - f: {string} playbook file name (*.yml)
   - s: {string} sign string for this request = md5(n+h+f+key) (key can be defined at sign_key)
   - c: {int} the number of concurrence  (optional, default value is 50.)
-  - i: {bool} immediately get response IT'S asynchronous mode (optional, default:False)
+  - i: {bool} immediately get response, IT'S asynchronous mode (optional, default:False)
 + post data sample:
 {"n":"play#id@project","h":"all","f":"/home/myname/myplaybook.yml","s":"1aa8c17520df23f0479423ff830316acf","c":50}
 
