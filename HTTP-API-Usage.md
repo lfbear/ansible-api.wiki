@@ -26,6 +26,7 @@
   - h: {string} host you wanna to run at, ex: all / 127.0.0.1 / 192.168.1.1,192.168.1.2
   - f: {string} playbook file name (*.yml)
   - s: {string} sign string for this request = md5(n+h+f+key) (key can be defined at sign_key)
+  - v_*: {string} custom vars in playbook, "v_" is fixed prefix and * is custom var's name
   - c: {int} the number of concurrence  (optional, default value is 50, abandon after 0.3.0)
   - i: {bool} immediately get response, IT'S asynchronous mode (optional, default:False, abandon after 0.3.0)
 + post data sample:
